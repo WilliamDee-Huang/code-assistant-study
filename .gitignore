@@ -87,6 +87,7 @@ nul
 *.jpeg
 !assets/*.png
 !docs/*.png
+!docs/images/*.png
 
 # Spec workflow (if not needed)
 .spec-workflow/

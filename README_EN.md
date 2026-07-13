@@ -8,6 +8,41 @@ A desktop screenshot-analysis tool for everyday learning, code comprehension, an
 
 [中文](README.md)
 
+## Feature overview
+
+| Feature | Description |
+| --- | --- |
+| Cross-device viewing | Publishes the latest completed AI response to a tokenized LAN page that a phone, tablet, or second computer can open without installing a client |
+| Screenshot analysis | Captures the current screen with a hotkey and sends it to Gemini or an OpenAI-compatible endpoint with the selected prompt |
+| Two provider configurations | Maintains separate API keys, base URLs, model lists, and proxy settings for Gemini and GPT-compatible endpoints |
+| Prompts and hotkeys | Manages multiple prompts and switches task context quickly with `Alt+1` through `Alt+9` |
+| Desktop response overlay | Displays AI responses on the host with Markdown and code-block support and adjustable background opacity |
+| Screenshot history and logs | Keeps a limited screenshot history and records request status, errors, and the cross-device access URL |
+| Explicit runtime control | Keeps the configuration window visible and lets the user start or stop hotkey listening with clear controls |
+
+## Interface preview
+
+### Desktop application
+
+![AI Screenshot Study Assistant desktop interface](docs/images/desktop-main-ui.png)
+
+The current desktop interface contains three primary pages:
+
+- **Basic settings**: select Gemini or GPT and configure the API, model, proxy, and overlay opacity.
+- **Prompt management**: maintain prompt names, content, and associated hotkeys.
+- **Runtime logs**: inspect application status, request errors, and the complete cross-device access URL.
+- **Bottom control bar**: see the current runtime state and explicitly start or stop hotkey listening.
+
+The screenshot was generated from the example configuration. The API key field contains masked placeholder text, not a real credential.
+
+### Cross-device web page
+
+<p align="center">
+  <img src="docs/images/mobile-response-view.png" alt="Cross-device response page in a mobile browser" width="420">
+</p>
+
+The cross-device page is laid out for a phone browser and shows the latest completed response, its update time, and code text with preserved line breaks. The second device installs no application, and the page does not receive the host desktop, original screenshots, or API keys.
+
 ## Cross-device viewing
 
 ```mermaid
@@ -183,16 +218,6 @@ Default hotkeys:
 | `Alt+W` | Save a screenshot without analysis |
 | `Alt+V` | Clear screenshot history |
 | `Alt+S` | Switch AI provider |
-
-## Other features
-
-- Google Gemini and OpenAI-compatible API support
-- Full-screen screenshot analysis and screenshot history
-- Configurable prompts and hotkeys
-- Markdown and code-block rendering
-- Token-protected cross-device web viewing
-- API request timeouts and error logging
-- A visible configuration window and user-initiated hotkey listener
 
 ## Security and privacy
 
