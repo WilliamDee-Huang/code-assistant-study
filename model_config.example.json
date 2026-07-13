@@ -1,0 +1,56 @@
+{
+  "config_version": "2.1.0",
+  "provider": "Gemini",
+  "gemini": {
+    "api_key": "your-gemini-api-key-here",
+    "model": "gemini-2.0-flash",
+    "base_url": "https://generativelanguage.googleapis.com",
+    "use_proxy": false,
+    "available_models": [
+      "gemini-2.0-flash",
+      "gemini-2.5-pro"
+    ]
+  },
+  "gpt": {
+    "api_key": "your-openai-api-key-here",
+    "model": "gpt-4o",
+    "base_url": "https://api.openai.com/v1",
+    "use_proxy": false,
+    "available_models": [
+      "gpt-4o",
+      "gpt-4o-mini"
+    ]
+  },
+  "proxy": "http://127.0.0.1:6789",
+  "ui": {
+    "window_width": 1100,
+    "window_height": 800,
+    "window_min_width": 900,
+    "window_min_height": 700,
+    "background_opacity": 120,
+    "mobile_view_enabled": false,
+    "mobile_view_host": "127.0.0.1",
+    "mobile_view_port": 8765,
+    "mobile_view_token": ""
+  },
+  "max_screenshot_history": 10,
+  "prompts": [
+    {
+      "name": "代码实现助手",
+      "hotkey": "alt+1",
+      "content": "你是一个专业的代码实现助手。请分析截图中的内容，并提供相应的代码实现。\n要求：\n1. 提供可运行的代码，解释通过注释提供\n2. 代码逻辑以最佳性能实现"
+    },
+    {
+      "name": "技术分析专家",
+      "hotkey": "alt+2",
+      "content": "你是一个技术分析专家。请分析截图中的内容：\n1. 详细的技术分析\n2. 可能的实现方案\n3. 最佳实践建议"
+    }
+  ],
+  "hotkeys": {
+    "toggle": "alt+q",
+    "screenshot_only": "alt+w",
+    "clear_screenshots": "alt+v",
+    "scroll_up": "alt+up",
+    "scroll_down": "alt+down"
+  }
+}
